@@ -31,7 +31,10 @@ import pandas as pd
 
 # 擷取內容funtion
 def getMessageContent(url):
+
     messageContentList=[]
+
+
     response = requests.get(url)
     soup = BeautifulSoup(response.text, 'lxml')
     blockquote = soup.find_all('blockquote', 'messageText SelectQuoteContainer ugc baseHtml')
